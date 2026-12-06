@@ -1,86 +1,107 @@
+# MATH461 — Interactive Machine Learning Studio
 
-# MATH461 AI & Machine Learning Intelligence Portal
-
-An academic front-end learning portal for the MATH461 Machine Learning course.
-
-## Academic Information
-
+## Student Information
 - Student: Kaifa Shareef
-- Roll Number: BSM_23_26
-- Program: BS Mathematics
+- Roll Number: BSM-23-26
+- Degree: BS Mathematics
 - Semester: VII
-- Course: Machine Learning (MATH 461)
+- Course: Machine Learning (MATH461)
 - Instructor: Prof. Dr. Imran Javaid
 - Department: CASPAM
 - University: Bahauddin Zakariya University, Multan
+- Academic Session: 2026–2027
 
-## Project Structure
+## Project Theme
+From Mathematical Knowledge to Interactive Digital Artifacts
 
-```text
-MATH461-AI-ML-Intelligence-Portal/
-│
-├── index.html
-├── README.md
-├── css/
-│   └── style.css
-└── js/
-    ├── data.js
-    └── app.js
-```
+## Project Purpose
+This website connects mathematical concepts with practical machine learning.
+It provides topic explanations, mathematical formulations, Python examples,
+interactive experiments, visualizations and learning assessments.
 
-## Included Learning Sections
+## Course Topics
+1. Introduction to Machine Learning
+2. Mathematical Foundations
+3. Data Representation
+4. Scikit-learn
+5. Data Acquisition and Web Scraping
+6. Data Wrangling and Preprocessing
+7. Feature Engineering
+8. Model Training and Validation
+9. k-Nearest Neighbors
+10. Naive Bayes
+11. Linear Regression
+12. Logistic Regression
+13. Support Vector Machines
+14. Decision Trees
+15. Random Forests
+16. Principal Component Analysis
+17. Manifold Learning
+18. k-Means Clustering
+19. Face Detection Pipeline
 
-- 19 Machine Learning topics
-- 10 2D visualization concepts
-- 5 3D visualization concepts
-- 8 algorithm learning cards
-- 10 simulation learning cards
-- 10 what-if scenarios
-- 5 digital mathematical tools listed
-- 3 dataset descriptions
-- 3 model comparison descriptions
-- 30 multiple-choice assessment questions
-- 10 Python examples
-- 1 applied Machine Learning project workflow
+## Website Features
+- Topic-wise machine learning explanations
+- Mathematical formulations
+- Python and Scikit-learn examples
+- Interactive 2D and 3D visualizations
+- Adjustable experiment parameters
+- Algorithm animation controls
+- Model evaluation and performance metrics
+- Learning questions and assessment activities
+- Responsive layout for desktop and mobile screens
 
 ## Technology Stack
-
 - HTML5
 - CSS3
 - JavaScript
-- Chart.js
-- Lucide Icons
+- Canvas API
+- Python examples
+- Scikit-learn
 
-## Run Locally
+## Project Files
+- index.html — website structure
+- style.css — website design and responsive styling
+- script.js — topics, calculations, visualizations and interactions
+- README.md — project documentation
 
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open `index.html` in a browser.
-4. For development, use the VS Code Live Server extension.
+## How to Run
+1. Keep index.html, style.css and script.js in the same folder.
+2. Open index.html in a modern browser.
+3. Use the navigation menu to open a course topic.
+4. Adjust the experiment controls to explore model behaviour.
+5. Use the 2D and 3D buttons to change the visualization.
 
 ## GitHub Pages Deployment
+1. Create a GitHub repository.
+2. Upload index.html, style.css, script.js and README.md.
+3. Open repository Settings.
+4. Select Pages.
+5. Choose the main branch and root folder.
+6. Save and wait for the deployment link.
 
-1. Open the existing GitHub repository.
-2. Upload `index.html` and `README.md` to the repository root.
-3. Create the `css` folder and upload `style.css`.
-4. Create the `js` folder and upload `data.js` and `app.js`.
-5. Open Settings → Pages.
-6. Select Deploy from a branch.
-7. Select the `main` branch and `/ (root)`.
-8. Save and wait for deployment.
+## Data and Responsible Use
+Experiments using generated data are educational demonstrations, not
+evidence of performance on real banking or institutional datasets.
+Real datasets should include source, license, collection date and
+preprocessing documentation. Personal or confidential information
+must not be uploaded without permission.
 
-## Important Technical Notes
+## Limitations
+Results depend on the generated data and selected parameters.
+A demonstration is not a substitute for a properly validated model.
+Real-world deployment requires suitable datasets, testing, monitoring
+and privacy safeguards.
 
-This project is a static front-end website.
+## References
+- https://scikit-learn.org/stable/
+- https://numpy.org/doc/
+- https://pandas.pydata.org/docs/
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript
+- https://www.python.org/doc/
 
-- The regression chart is an interactive mathematical illustration.
-- The benchmark chart contains illustrative values, not measured model results.
-- The dataset section describes public educational datasets; it does not load the raw dataset files.
-- The 3D visualization section currently presents learning concepts as cards; it does not yet render interactive 3D scenes.
-- Algorithm and simulation cards are educational descriptions; they are not all executable animations.
-- The quiz runs in the browser and does not save scores to a server.
-- No production authentication, database, or server-side model training is included.
-
-## Academic Integrity
-
-Verify all explanations, formulas, sources and practical results against course material before submission. Add references and an AI-use declaration according to the instructor's requirements.
+## AI Use Disclosure
+AI tools may have assisted with drafting, debugging or explaining parts
+of this educational project. The student should review, test and
+understand all submitted code and disclose assistance according to
+course instructions.
