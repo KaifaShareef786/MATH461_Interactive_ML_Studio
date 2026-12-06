@@ -1,257 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08111f">
-  <meta name="description" content="MATH 461 Interactive Machine Learning Studio — From Mathematical Knowledge to Interactive Digital Artifacts.">
-  <title>MATH 461 | Interactive Machine Learning Studio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="MATH 461 Machine Learning interactive learning studio. Explore mathematical foundations, supervised and unsupervised learning, visualizations, simulations and digital artifacts."
+    >
+
+    <meta name="author" content="Kaifa Shareef">
+    <meta name="theme-color" content="#071321">
+
+    <title>MATH 461 | Interactive Machine Learning Studio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="app-shell">
+    <div class="layout">
 
-  <aside class="sidebar" id="sidebar">
-    <div class="brand">
-      <div class="brand-mark">M<span>L</span></div>
-      <div>
-        <h2>MATH 461</h2>
-        <p>Machine Learning Studio</p>
-      </div>
-    </div>
+        <!-- =========================================
+             LEFT SIDEBAR
+        ========================================== -->
 
-    <div class="course-label">ACADEMIC WORKSPACE</div>
-    <div class="student-card">
-      <div class="avatar">KS</div>
-      <div>
-        <strong>Kaifa Shareef</strong>
-        <span>BS Mathematics · Semester VII</span>
-        <span>Roll No: BSM-23-26</span>
-      </div>
-    </div>
+        <aside class="side" id="sidebar">
 
-    <div class="progress-heading">
-      <span>Learning progress</span>
-      <strong id="progressText">0 / 19</strong>
-    </div>
-    <div class="progress-track">
-      <div class="progress-fill" id="bar"></div>
-    </div>
+            <div class="brand-area">
 
-    <nav class="navigation" id="nav" aria-label="Main navigation">
-      <button class="nav-link active" data-page="home">⌂ <span>Overview</span></button>
-      <button class="nav-link" data-page="foundations">∑ <span>Mathematical Foundations</span></button>
-      <button class="nav-link" data-page="data">▦ <span>Data Laboratory</span></button>
-      <button class="nav-link" data-page="supervised">◈ <span>Supervised Learning</span></button>
-      <button class="nav-link" data-page="unsupervised">◉ <span>Unsupervised Learning</span></button>
-      <button class="nav-link" data-page="lab">⌘ <span>Interactive Lab</span></button>
-      <button class="nav-link" data-page="visualizations">▥ <span>Visualization Gallery</span></button>
-      <button class="nav-link" data-page="animations">▷ <span>Animation Laboratory</span></button>
-      <button class="nav-link" data-page="playground">⚙ <span>What-if Playground</span></button>
-      <button class="nav-link" data-page="comparison">⇄ <span>Algorithm Comparison</span></button>
-      <button class="nav-link" data-page="applications">◎ <span>Real-world Applications</span></button>
-      <button class="nav-link" data-page="artifacts">◇ <span>Digital Artifacts</span></button>
-      <button class="nav-link" data-page="python">⌘ <span>Python & Scikit-learn</span></button>
-      <button class="nav-link" data-page="datasets">▤ <span>Dataset Repository</span></button>
-      <button class="nav-link" data-page="assessment">✓ <span>Assessment Centre</span></button>
-      <button class="nav-link" data-page="project">▣ <span>Semester Project</span></button>
-      <button class="nav-link" data-page="about">ⓘ <span>About & References</span></button>
-    </nav>
+                <div class="eyebrow">
+                    CASPAM · BZU MULTAN
+                </div>
 
-    <div class="sidebar-bottom">
-      <span class="online-dot"></span>
-      Interactive learning environment
-      <small>Fall 2026 · BZU Multan</small>
-    </div>
-  </aside>
+                <div class="brand">
+                    MATH 461
+                    <span>Machine Learning Studio</span>
+                </div>
 
-  <main class="main-area">
-    <header class="topbar">
-      <div class="topbar-left">
-        <button class="menu-button" id="toggleNav" aria-label="Toggle navigation">☰</button>
-        <div>
-          <span class="breadcrumb">MATH 461 / <b id="crumb">OVERVIEW</b></span>
-          <h3>Interactive Learning Workspace</h3>
-        </div>
-      </div>
-      <div class="topbar-right">
-        <span class="semester-tag">FALL 2026</span>
-        <button class="top-button" id="homeBtn">Course Home ↗</button>
-      </div>
-    </header>
+                <p class="course-meta">
+                    BS Mathematics · Semester VII<br>
+                    Fall 2026
+                </p>
 
-    <section id="content" class="page-content">
-
-      <section class="hero">
-        <div class="hero-copy">
-          <div class="eyebrow"><span></span> FROM MATHEMATICS TO INTELLIGENCE</div>
-          <h1>Explore Machine Learning.<br><em>Understand the Mathematics.</em></h1>
-          <p>
-            An interactive academic environment for learning, visualizing,
-            experimenting with, and applying the fundamental concepts of
-            Machine Learning.
-          </p>
-          <div class="hero-actions">
-            <button class="primary-button" id="startLearning">Explore Learning Modules ↗</button>
-            <button class="secondary-button" id="openLaboratory">Open Interactive Lab</button>
-          </div>
-          <div class="hero-meta">
-            <span>19 Core Topics</span>
-            <span>Interactive Experiments</span>
-            <span>Python-Based Learning</span>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="core-node">ML</div>
-          <span class="node node-a">∑</span>
-          <span class="node node-b">01</span>
-          <span class="node node-c">AI</span>
-          <span class="node node-d">ƒ(x)</span>
-          <div class="visual-caption">MATHEMATICS · DATA · MODELS</div>
-        </div>
-      </section>
-
-      <section class="stats-grid">
-        <article class="stat-card">
-          <span class="stat-icon">▦</span>
-          <p>Learning modules</p>
-          <h2>19</h2>
-          <small>Core Machine Learning topics</small>
-        </article>
-        <article class="stat-card">
-          <span class="stat-icon">⌘</span>
-          <p>Interactive workspace</p>
-          <h2>01</h2>
-          <small>Experiment with model parameters</small>
-        </article>
-        <article class="stat-card">
-          <span class="stat-icon">∑</span>
-          <p>Mathematical approach</p>
-          <h2>∞</h2>
-          <small>From equations to applications</small>
-        </article>
-        <article class="stat-card">
-          <span class="stat-icon">✓</span>
-          <p>Assessment centre</p>
-          <h2>30+</h2>
-          <small>Practice and knowledge checks</small>
-        </article>
-      </section>
-
-      <section class="section-block">
-        <div class="section-heading">
-          <div>
-            <span class="section-kicker">YOUR LEARNING JOURNEY</span>
-            <h2>Explore the curriculum</h2>
-            <p>Build understanding step by step, from mathematical concepts to intelligent models.</p>
-          </div>
-          <span class="section-index">01 — 19</span>
-        </div>
-        <div class="module-grid" id="moduleGrid"></div>
-      </section>
-
-      <section class="section-block lab-preview">
-        <div class="section-heading">
-          <div>
-            <span class="section-kicker">EXPERIMENT · OBSERVE · LEARN</span>
-            <h2>Interactive Machine Learning Lab</h2>
-            <p>Change model settings and explore how learning behaviour changes.</p>
-          </div>
-          <span class="live-tag"><i></i> LIVE EXPERIMENT</span>
-        </div>
-
-        <div class="lab-layout">
-          <div class="lab-controls">
-            <label for="algorithmSelect">Select algorithm</label>
-            <select id="algorithmSelect">
-              <option value="knn">k-Nearest Neighbors</option>
-              <option value="linear">Linear Regression</option>
-              <option value="logistic">Logistic Regression</option>
-              <option value="svm">Support Vector Machine</option>
-              <option value="kmeans">k-Means Clustering</option>
-            </select>
-
-            <div class="control-heading">
-              <label for="parameter">Model parameter</label>
-              <output id="parameterValue">5</output>
             </div>
-            <input id="parameter" type="range" min="1" max="15" value="5">
 
-            <p class="control-help" id="parameterHelp">
-              Change k to explore how the number of neighbours affects classification.
-            </p>
+            <div class="student-profile">
 
-            <button class="primary-button full-button" id="runExperiment">Run Experiment ↗</button>
-            <button class="secondary-button full-button" id="resetExperiment">Reset Experiment</button>
-          </div>
+                <div class="profile-avatar" aria-hidden="true">
+                    KS
+                </div>
 
-          <div class="plot-panel">
-            <div class="plot-header">
-              <div>
-                <strong id="plotTitle">Model Visualization</strong>
-                <span>Synthetic educational dataset</span>
-              </div>
-              <span class="plot-live">● COMPUTED VIEW</span>
+                <div class="profile-details">
+                    <strong>Kaifa Shareef</strong>
+                    <span>Roll No: BSM-23-26</span>
+                    <span>BS Mathematics · Semester VII</span>
+                </div>
+
             </div>
-            <canvas id="plot" width="850" height="440" aria-label="Machine learning model visualization"></canvas>
-            <div class="plot-legend">
-              <span><i class="legend-one"></i> Class / Group A</span>
-              <span><i class="legend-two"></i> Class / Group B</span>
-              <span><i class="legend-line"></i> Model pattern</span>
+
+            <div class="instructor-info">
+                <span class="info-label">COURSE INSTRUCTOR</span>
+                <strong>Prof. Dr. Imran Javaid</strong>
+                <span>Department of CASPAM</span>
+                <span>Bahauddin Zakariya University</span>
             </div>
-            <p class="plot-note" id="plotnote">
-              Adjust the parameter and run the experiment to update the visualization.
-            </p>
-          </div>
-        </div>
-      </section>
 
-      <section class="section-block">
-        <div class="section-heading">
-          <div>
-            <span class="section-kicker">LEARNING BY APPLICATION</span>
-            <h2>From concepts to digital artifacts</h2>
-            <p>Explore how mathematical knowledge supports practical problem-solving.</p>
-          </div>
-        </div>
-        <div class="artifact-grid">
-          <article class="artifact-card">
-            <span class="artifact-number">01</span>
-            <div class="artifact-symbol">⌁</div>
-            <h3>Prediction Studio</h3>
-            <p>Explore how a trained model can estimate an outcome from input features.</p>
-            <span class="artifact-type">SUPERVISED LEARNING</span>
-          </article>
-          <article class="artifact-card">
-            <span class="artifact-number">02</span>
-            <div class="artifact-symbol">◉</div>
-            <h3>Clustering Explorer</h3>
-            <p>Investigate how observations can be grouped by similarities in their features.</p>
-            <span class="artifact-type">UNSUPERVISED LEARNING</span>
-          </article>
-          <article class="artifact-card">
-            <span class="artifact-number">03</span>
-            <div class="artifact-symbol">∑</div>
-            <h3>Mathematical Explorer</h3>
-            <p>Connect vectors, distance, probability and optimization with ML models.</p>
-            <span class="artifact-type">MATHEMATICAL FOUNDATIONS</span>
-          </article>
-        </div>
-      </section>
+            <button
+                class="mobile"
+                id="toggleNav"
+                type="button"
+                aria-expanded="false"
+                aria-controls="nav"
+            >
+                <span aria-hidden="true">☰</span>
+                Course Navigation
+            </button>
 
-    </section>
+            <div class="progress-area">
 
-    <footer class="footer">
-      <div><strong>MATH 461 · Machine Learning Studio</strong><span>From Mathematical Knowledge to Interactive Digital Artifacts</span></div>
-      <div>BS Mathematics · Semester VII · Fall 2026</div>
-    </footer>
-  </main>
-</div>
+                <div class="progress-heading">
+                    <span>Course Progress</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
 
-<script src="script.js"></script>
+                <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Course module completion"
+                    aria-valuemin="0"
+                    aria-valuemax="19"
+                    aria-valuenow="0"
+                    id="progress"
+                >
+                    <span id="bar"></span>
+                </div>
+
+                <p id="progressText">
+                    0 / 19 modules completed
+                </p>
+
+            </div>
+
+            <!-- JavaScript generates the 19 course modules here -->
+            <nav
+                class="nav"
+                id="nav"
+                aria-label="MATH 461 course modules"
+            >
+            </nav>
+
+            <div class="sidebar-footer">
+                <span>ACADEMIC SESSION</span>
+                <strong>2026–2027</strong>
+                <small>Machine Learning · MATH 461</small>
+            </div>
+
+        </aside>
+
+
+        <!-- =========================================
+             MAIN WEBSITE CONTENT
+        ========================================== -->
+
+        <main class="main" id="mainContent">
+
+            <!-- Top navigation bar -->
+
+            <header class="top">
+
+                <div class="breadcrumb-area">
+                    <span class="breadcrumb-label">
+                        MATH 461 / MACHINE LEARNING
+                    </span>
+
+                    <span id="crumb">
+                        COURSE HOME
+                    </span>
+                </div>
+
+                <div class="top-actions">
+
+                    <span class="academic-badge">
+                        BS MATHEMATICS · VII
+                    </span>
+
+                    <button
+                        id="homeBtn"
+                        type="button"
+                        class="home-button"
+                    >
+                        <span aria-hidden="true">⌂</span>
+                        Course Home
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- Main content is generated by script.js -->
+
+            <div id="content" aria-live="polite">
+
+                <section class="hero loading-screen">
+
+                    <div class="eyebrow">
+                        FROM MATHEMATICAL KNOWLEDGE
+                        TO INTERACTIVE DIGITAL ARTIFACTS
+                    </div>
+
+                    <h1>
+                        Interactive Machine Learning Studio
+                    </h1>
+
+                    <p>
+                        Explore the mathematical foundations of machine
+                        learning through interactive experiments,
+                        computational simulations, algorithm
+                        visualizations and practical digital artifacts.
+                    </p>
+
+                    <div class="loading-indicator">
+                        Loading the MATH 461 learning environment...
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- =====================================
+                 FOOTER
+            ====================================== -->
+
+            <footer class="footer">
+
+                <div class="footer-main">
+
+                    <div>
+                        <strong>MATH 461</strong>
+                        <p>
+                            Fundamentals of Machine Learning
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>Academic Profile</strong>
+                        <p>
+                            Kaifa Shareef · BSM-23-26
+                        </p>
+                        <p>
+                            BS Mathematics · Semester VII
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>Institution</strong>
+                        <p>
+                            CASPAM
+                        </p>
+                        <p>
+                            Bahauddin Zakariya University, Multan
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span>
+                        Course Instructor: Prof. Dr. Imran Javaid
+                    </span>
+
+                    <span>
+                        Academic Session 2026–2027
+                    </span>
+                </div>
+
+                <p class="footer-disclaimer">
+                    Educational demonstrations use synthetic data
+                    unless a dataset is explicitly identified and cited.
+                    Interactive outputs are learning demonstrations,
+                    not claims of production deployment.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- Main application logic -->
+    <script src="script.js" defer></script>
+
 </body>
 </html>
